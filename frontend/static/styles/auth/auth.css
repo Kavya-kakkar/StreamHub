@@ -1,0 +1,96 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../../media/images/auth_back.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input {
+    width: 85%;
+    height: 20%;
+    margin-left: 20px;
+    margin-bottom: 30px;
+    padding-left: 10px;
+    color: white;
+    background-color: #19191984;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.274);
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid rgba(255, 255, 255, 0.783);
+}
+
+p {
+    padding-bottom: 15px;
+}
+
+.container {
+    width: 30%;
+    height: 60%;
+    background-color: #19191984;
+    border-radius: 18px;
+    box-shadow: -4px 4px 4px #19191984 ;
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+}
+
+#label {
+    grid-row: 1;
+    color: white;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-left: 20px;
+}
+
+.user-container {
+    width: 100%;
+    height: 100%;
+    grid-row: 2;
+}
+
+.links {
+    grid-row: 4;
+    align-self: self-end;
+    width: 250px;
+    margin-left: 20px;
+    margin-bottom: 30px;
+    color: white;
+    font-size: 12px;
+}
+
+.link {
+    color: #b40710;
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;  
+}
+
+.submit-button {
+    grid-row: 3;
+    justify-self: start;
+    width: 20%;
+    height: 22%;
+    margin-left: 20px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #b40710ee;
+    border-width: 0px;
+    border-radius: 7px;
+}
+
+.sumbit-button:hover {
+    cursor: pointer;
+    background-color: #b40710;
+}
+
+

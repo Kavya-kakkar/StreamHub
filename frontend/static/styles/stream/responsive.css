@@ -1,0 +1,178 @@
+@media (min-width: 344px) and (max-width: 450px) {
+    body {
+        width: 95vw;
+        height: 150vh;
+    }
+
+    .container {
+        grid-template-rows: repeat(10, 1fr);
+        grid-template-columns: repeat(10, 1fr);
+    }
+
+    .stream-container {
+        grid-column: 1/ 10;
+        margin-left: 5px;
+    }
+
+    .stream-details {
+        grid-column: 1 / 10;
+        height: 70px;
+        margin-left: 5px;
+    }
+
+    #channel-logo {
+        align-self: flex-start;
+        width: 30px;
+        height: 30px;
+        margin-top: 20px;
+    }
+
+    #stream-title {
+        margin-top: 35px;
+        font-size: 12px;
+    }
+
+    .live-chat {
+        height: 100%;
+        width: 100%;
+        margin-left: 5px;
+        margin-top: 50px;
+        grid-row: 5 / 8;
+        grid-column: 1 / 10;
+    }
+
+    #message {
+        width: 80%;
+        font-size: 5px;
+    }
+
+    .description {
+        margin-top: 0px;
+        margin-left: 5px;
+        grid-row: 4 / 6;
+        grid-column: 1 / 10;
+    }
+
+    .description-label, #description-content {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 451px) and (max-width: 1000px) {
+    body {
+        width: 95vw;
+        height: 150vh;
+    }
+
+    .container {
+        grid-template-rows: repeat(10, 1fr);
+        grid-template-columns: repeat(10, 1fr);
+    }
+
+    .stream-container {
+        grid-column: 1/ 10;
+        margin-left: 5px;
+    }
+
+    .stream-details {
+        grid-column: 1 / 10;
+        height: 70px;
+        margin-left: 5px;
+    }
+
+    #channel-logo {
+        align-self: flex-start;
+        width: 30px;
+        height: 30px;
+        margin-top: 20px;
+    }
+
+    #stream-title {
+        margin-top: 35px;
+        font-size: 12px;
+    }
+
+    .live-chat {
+        height: 100%;
+        width: 100%;
+        margin-left: 5px;
+        margin-top: 20px;
+        grid-row: 5 / 8;
+        grid-column: 1 / 10;
+    }
+
+    #message {
+        width: 80%;
+        height: 50%;
+        font-size: 10px;
+    }
+
+    .description {
+        margin-top: 0px;
+        margin-left: 5px;
+        grid-row: 4 / 6;
+        grid-column: 1 / 10;
+    }
+
+    .description-label, #description-content {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 1001px) and (max-width: 1500px) {
+    body {
+        overflow: hidden;
+        width: 95vw;
+    }
+
+    .container {
+        grid-template-rows: repeat(10, 1fr);
+        grid-template-columns: repeat(10, 1fr);
+        width: 98%;
+    }
+
+    .stream-container {
+        grid-row: 1 / 4;
+        grid-column: 1/ 8;
+        margin-left: 20px;
+    }
+
+    .live-chat {
+        grid-row: 1 / 6;
+        grid-column: 8 / 11;
+    }
+
+    #message {
+        width: 80%;
+        height: 30%;
+    }
+
+    .stream-details {
+        grid-row: 4 / 5;
+        grid-column: 1 / 8;
+        margin-top: 30px;
+    }
+
+    #channel-logo {
+        margin-top: 0px;
+    }
+
+    #stream-title {
+        margin-top: 35px;
+        font-size: 15px;
+    }
+
+    .description {
+        grid-row: 5;
+        grid-column: 1 / 8;
+        margin-top: 0px;
+    }
+
+    .description-label {
+        font-size: 15px;
+    }
+
+    #description-content {
+        font-size: 14px;
+    }
+}

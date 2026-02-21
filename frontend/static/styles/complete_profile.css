@@ -1,0 +1,95 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../media/images/auth_back.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input[type="file"] {
+    display: none;
+  }
+
+.form-container {
+    width: 30%;
+    height: 60%;
+    background-color: #19191984;
+    border-radius: 18px;
+    box-shadow: -4px 4px 4px #19191984 ;
+    display: grid;
+    grid-template-rows: repeat(10, 1fr);
+    grid-template-columns: repeat(10, 1fr);
+}
+
+#label {
+    grid-row: 1;
+    grid-column: 1 / 11;
+    color: white;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-left: 20px;
+}
+
+#username-box {
+    grid-row: 3 / 6;
+    grid-column: 1 / 11;
+    width: 85%;
+    height: 20%;
+    margin-left: 20px;
+    padding-left: 10px;
+    color: white;
+    background-color: #19191984;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.274);
+}
+
+.banner-upload, .profile-pic-upload {
+    display: inline-block;
+    width: 480px;
+    height: 25px;
+    margin-top: 20px;
+    margin-left: 20px;
+    padding: 10px 10px;
+    color: rgba(255, 255, 255, 0.525);
+    font-size: 13px;
+    border: 1px solid rgba(255, 255, 255, 0.274);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.banner-upload {
+    grid-row: 4;
+    grid-column: 1 / 10;
+    margin-bottom: 10px;
+}
+
+.profile-pic-upload {
+    grid-row: 5;
+    grid-column: 1 / 10;
+}
+
+#username-box:hover, .banner-upload:hover {
+    outline: none;
+    border: 1px solid rgba(255, 255, 255, 0.783);
+}
+
+#submit {
+    grid-row: 7;
+    grid-column: 1 / 10;
+    height: 40px;
+    margin-left: 10px;
+    color: white;
+    font-weight: bold;
+    background-color: #B40710ee;
+    border-width: 0px;
+    border-radius: 10px;
+}
+
+#submit {
+    cursor: pointer;
+    background-color: #b40710;
+}

@@ -1,0 +1,53 @@
+.navbar {
+    position: sticky;
+    width: 100vw;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left-part {
+    width: 130px;
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#app-name {
+    font-weight: 100;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#search-bar {
+    width: 30%;
+    height: 45%;
+    padding-left: 10px;
+    font-size: 13px;
+    border: 1px solid #6e6e6e;
+    border-radius: 5px;
+}
+
+#search-bar:hover {
+    outline: none;
+    border: 1px solid black;
+}
+
+.right-part {
+    width: 70px;
+    height: 100%;
+    margin-right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#notification-icon, #account-icon {
+    width: 25px;
+}
+

@@ -1,0 +1,119 @@
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.upload-form {
+    width: 40%;
+    height: 80%;
+    background-color: rgba(211, 211, 211, 0.419);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+#label {
+    margin-top: 20px;
+}
+
+.form {
+    width: 80%;
+    height: 80%;
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    grid-template-rows: repeat(20, 1fr);
+}
+
+.video-source-container {
+    grid-row: 1;
+    margin-top: 30px;
+}
+
+.audio-source-container {
+    grid-row: 2;
+}
+
+.video-source-container, .audio-source-container, .stream-category {
+    grid-column: 1 / 21;
+    width: 100%;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+#video-source-label, #audio-source-label, #stream-category-label {
+    font-size: 13px;
+}
+
+#video-source, #audio-source, #category {
+    width: 100%;
+    height: 25px;
+    margin-top: 7px;
+    padding-left: 10px;
+    font-size: 12px;
+    background-color: rgba(211, 211, 211, 0.419);
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+#video-source:focus, #audio-source:focus, #category {
+    outline: none;
+}
+
+#stream-title, #description {
+    grid-column: 1 / 21;
+    grid-row: 4;
+    width: 97%;
+    height: 35px;
+    padding-left: 10px;
+    font-size: 15px;
+    background-color: rgba(211, 211, 211, 0.419);
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+#description {
+    grid-row: 9;
+}
+
+.thumbnail-container {
+    grid-row: 13;
+    grid-column: 1 / 21;
+    width: 100%;
+    height: 170px;
+    border: 1px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#thumbnail-image {
+    width: 50px;
+    height: 50px;
+}
+
+.start {
+    grid-row: 19;
+    grid-column: 1 / 21;
+    width: 100%;
+    height: 40px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    background-color: black;
+    border: 1px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.start:hover {
+    background-color: rgba(0, 0, 0, 0.722);
+}
+
+

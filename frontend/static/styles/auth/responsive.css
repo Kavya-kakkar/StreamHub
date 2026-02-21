@@ -1,0 +1,115 @@
+@media (max-width: 469px) {
+    body {
+        justify-content: left;
+    }
+
+    input {
+        width: 80%;
+        height: 25%;
+        margin-bottom: 15px;
+        font-size: 10px;
+        border-radius: 5px;
+    }
+    
+    p {
+        font-size: 8px;
+    }
+
+    .container {
+        width: 85%;
+        height: 40%;
+        margin-left: 20px;
+    }
+
+    #label {
+        font-size: 1rem;
+    }
+
+    .sumbit-button {
+        width: 50px;
+        height: 20px;
+        margin-top: 10px;
+        font-size: 9px;
+        border-radius: 5px;
+    }
+}
+
+@media (min-width: 470px) and (max-width: 767px) {
+    body {
+        justify-content: left;
+    }
+
+    input {
+        width: 80%;
+        height: 30%;
+        margin-bottom: 20px;
+    }
+
+    .container {
+        width: 60%;
+        height: 40%;
+        margin-left: 20% ;
+    }
+
+    #label {
+        font-size: 1rem;
+    }
+
+    .sumbit-button {
+        width: 100px;
+        height: 30px;
+        margin-top: 20px;
+        font-size: 12px;
+    }
+
+    .links {
+        margin-top: 0px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 950px) {
+    input {
+        width: 80%;
+        height: 30%;
+    }
+
+    .container {
+        width: 60%;
+        height: 60%;
+        margin-left: 10%;
+    }
+
+    #label {
+        font-size: 1.5rem;
+    }
+
+    .sumbit-button {
+        width: 100px;
+        height: 30px;
+        margin-top: 20px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 951px) and (max-width: 1388px) {
+    input {
+        width: 80%;
+        height: 30%;
+        margin-bottom: 20px;
+    }
+
+    .container {
+        width: 40%;
+    }
+
+    #label {
+        font-size: 1.5rem;
+    }
+
+    .sumbit-button {
+        width: 100px;
+        height: 30px;
+        margin-top: 20px;
+        font-size: 12px;
+    }
+}

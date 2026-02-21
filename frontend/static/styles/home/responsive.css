@@ -1,0 +1,88 @@
+@media (min-width: 344px) and (max-width: 750px){
+    body {
+        width: 100vw;
+        height: 150vh;
+        /* overflow: hidden; */
+    }
+
+    .category-container {
+        width: 90%;
+    }
+
+    .category {
+       width: 16%;
+    }
+
+    .category-text {
+        font-size: 0.5rem;
+    }
+
+    .all-streams {
+        grid-template-columns: repeat(1, 92%);
+        grid-template-rows: repeat(10, 220px);
+    }
+
+    .stream {
+        width: 100%;
+        height: 90%;
+    }
+
+    .channel-logo {
+        width: 25px;
+        height: 25px;
+    }
+
+    .stream-title {
+        margin-top: 10px;
+    }
+
+    #Valorant, #React, #Pubg, #Course, #Development, #Computer, .banner-container{
+        display: none;
+    }   
+}
+
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    .category-container {
+        width: 90%;
+        justify-content: space-between;
+    }
+
+    .category {
+        width: 3.5rem;
+    }
+
+    #New-To-You, #Music, #Development, .banner-container {
+        display: none;
+    }
+
+    .category-text {
+        font-size: 0.6rem;
+    }
+
+    .all-streams {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+    }
+
+    .channel-logo {
+        width: 25px;
+        height: 25px;
+    }
+
+    .stream-title {
+        margin-top: 10px;
+        margin-left: 10px;
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 1001px) and (max-width: 1500px) {
+    .category-container {
+        width: 90%;
+    }
+
+    .all-streams {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

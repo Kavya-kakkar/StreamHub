@@ -1,0 +1,29 @@
+@media (min-width: 344px) and (max-width: 800px) {
+        .left-part {
+            width: 100px;
+        }
+
+        #menu-bar {
+            width: 20px;
+        }
+
+        #app-name {
+            font-size: 12px;
+        }
+
+        #search-bar {
+            width: 25%;
+            height: 17px;
+            font-size: 11px;
+            border-radius: 5px;
+        }
+
+        .right-part {
+            margin-right: 10px;
+            width: 50px;
+        }
+        
+        #notification-icon, #account-icon {
+            width: 20px;
+        }
+}
